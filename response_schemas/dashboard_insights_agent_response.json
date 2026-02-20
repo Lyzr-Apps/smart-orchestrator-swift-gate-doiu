@@ -1,0 +1,24 @@
+{
+  "agent_name": "Dashboard Insights Agent",
+  "agent_id": "69988fe483c6cf5f620272d8",
+  "description": "Answers natural language questions about dashboard KPIs, chart data, and trends. Receives current dashboard context (visible metrics, filters applied) and provides concise analytical insights, summaries, and recommendations.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "insight": "string",
+    "key_findings": [
+      "string"
+    ],
+    "recommendation": "string",
+    "confidence": "string"
+  },
+  "example_response": {
+    "insight": "The main analytical insight or answer to the user's question",
+    "key_findings": [
+      "sample string"
+    ],
+    "recommendation": "Actionable recommendation based on the analysis",
+    "confidence": "Confidence level based on available data"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "User Query",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "dashboard_insights_agent",
+        "type": "Agent",
+        "label": "Dashboard Insights Agent",
+        "nodeCategory": "agent"
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Insights Response",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      {
+        "source": "input_node",
+        "target": "dashboard_insights_agent"
+      },
+      {
+        "source": "dashboard_insights_agent",
+        "target": "output_node"
+      }
+    ]
+  },
+  "agents": [
+    {
+      "node_id": "dashboard_insights_agent",
+      "agent_id": "69988fe483c6cf5f620272d8",
+      "name": "Dashboard Insights Agent",
+      "description": "Answers natural language questions about dashboard KPIs, chart data, and trends. Receives current dashboard context (visible metrics, filters applied) and provides concise analytical insights, summaries, and recommendations.",
+      "agent_type": "json",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "has_knowledge_base": false,
+      "has_tools": false,
+      "image_output": false,
+      "voice_output": false,
+      "file_output": false
+    }
+  ]
+}
